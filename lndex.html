@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BILAL | Premium Restaurant</title>
+
+    <meta name="description" content="BILAL рестораны — өзгөчө даам, сапат жана мыкты тейлөө.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- LOADING -->
+<div class="loader" id="loader">
+    <div class="loader-logo">BILAL</div>
+    <div class="loader-line"></div>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <p>✦ BILAL PREMIUM RESTAURANT ✦</p>
+    <span>Даамдын эң мыкты тандоосу</span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        <div class="logo-icon">B</div>
+
+        <div class="logo-text">
+            <h2>BILAL</h2>
+            <span>PREMIUM RESTAURANT</span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="#home">Башкы бет</a>
+        <a href="#menu">Меню</a>
+        <a href="#favorites">Сүйүктүүлөр</a>
+        <a href="#about">Биз жөнүндө</a>
+        <a href="#contact">Байланыш</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button class="header-icon" onclick="openLogin()">
+            <i class="fa-regular fa-user"></i>
+        </button>
+
+        <button class="header-icon" onclick="showFavorites()">
+            <i class="fa-regular fa-heart"></i>
+        </button>
+
+        <button class="header-icon cart-button" onclick="openCart()">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu" onclick="toggleMobileMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- MOBILE NAVIGATION -->
+<div class="mobile-navigation" id="mobileNavigation">
+    <a href="#home">Башкы бет</a>
+    <a href="#menu">Меню</a>
+    <a href="#favorites">Сүйүктүүлөр</a>
+    <a href="#about">Биз жөнүндө</a>
+    <a href="#contact">Байланыш</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="gold-label">
+            WELCOME TO BILAL RESTAURANT
+        </span>
+
+        <h1>
+            Ар бир даамда
+            <span>өзгөчө ырахат</span>
+        </h1>
+
+        <p>
+            Сиз үчүн эң мыкты азыктардан даярдалган
+            өзгөчө тамактар. Сапат, даам жана
+            люкс тейлөө бир жерде.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="gold-button">
+                Менюну көрүү
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#about" class="outline-button">
+                Биз жөнүндө
+            </a>
+
+        </div>
+
+        <div class="hero-info">
+
+            <div>
+                <strong>100%</strong>
+                <span>Сапат</span>
+            </div>
+
+            <div>
+                <strong>FRESH</strong>
+                <span>Жаңы азыктар</span>
+            </div>
+
+            <div>
+                <strong>PREMIUM</strong>
+                <span>Мыкты тейлөө</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=90"
+        alt="BILAL ресторан интерьер">
+
+        <div class="hero-image-card">
+            <span>✦ SPECIAL EXPERIENCE</span>
+            <h3>Өзгөчө даам дүйнөсү</h3>
+            <p>Ар бир конок биз үчүн маанилүү</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADVANTAGES -->
+<section class="advantages">
+
+    <div class="advantage">
+        <i class="fa-solid fa-leaf"></i>
+        <div>
+            <h3>Жаңы азыктар</h3>
+            <p>Сапаттуу жана таза азыктар</p>
+        </div>
+    </div>
+
+    <div class="advantage">
+        <i class="fa-solid fa-utensils"></i>
+        <div>
+            <h3>Өзгөчө даам</h3>
+            <p>Атайын даярдалган рецепттер</p>
+        </div>
+    </div>
+
+    <div class="advantage">
+        <i class="fa-solid fa-crown"></i>
+        <div>
+            <h3>Премиум тейлөө</h3>
+            <p>Ар бир конокко өзгөчө мамиле</p>
+        </div>
+    </div>
+
+    <div class="advantage">
+        <i class="fa-solid fa-heart"></i>
+        <div>
+            <h3>Сиздин табитиңиз</h3>
+            <p>Өзүңүз каалаган тамакты тандаңыз</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- MENU SECTION -->
+<section class="menu-section" id="menu">
+
+    <div class="section-heading">
+
+        <span class="gold-label">OUR PREMIUM MENU</span>
+
+        <h2>Биздин өзгөчө меню</h2>
+
+        <p>
+            Жүздөгөн даамдардын арасынан
+            өзүңүзгө жакканын табыңыз.
+        </p>
+
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-container">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Тамактын атын жазыңыз..."
+        >
+
+        <button id="searchButton">
+            Издөө
+        </button>
+
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="categories" id="categories">
+
+        <button class="category-btn active" data-category="Баары">
+            Баары
+        </button>
+
+        <button class="category-btn" data-category="Салаттар">
+            🥗 Салаттар
+        </button>
+
+        <button class="category-btn" data-category="Негизги тамактар">
+            🍽️ Негизги тамактар
+        </button>
+
+        <button class="category-btn" data-category="Шорполор">
+            🍲 Шорполор
+        </button>
+
+        <button class="category-btn" data-category="Фастфуд">
+            🍔 Фастфуд
+        </button>
+
+        <button class="category-btn" data-category="Суусундуктар">
+            🥤 Суусундуктар
+        </button>
+
+        <button class="category-btn" data-category="Десерттер">
+            🍰 Десерттер
+        </button>
+
+    </div>
+
+    <!-- CUSTOMER TASTE -->
+    <div class="taste-section">
+
+        <div class="taste-heading">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            <div>
+                <h3>Сиздин табитиңиз кандай?</h3>
+                <p>Төмөнкү өзгөчөлүктөрдү тандаңыз.</p>
+            </div>
+        </div>
+
+        <div class="taste-options">
+
+            <label>
+                <input type="checkbox" value="Майы аз" class="taste-filter">
+                <span>🥗 Майы аз</span>
+            </label>
+
+            <label>
+                <input type="checkbox" value="Жашылча көп" class="taste-filter">
+                <span>🥬 Жашылча көп</span>
+            </label>
+
+            <label>
+                <input type="checkbox" value="Жеңил" class="taste-filter">
+                <span>🌿 Жеңил тамак</span>
+            </label>
+
+            <label>
+                <input type="checkbox" value="Ачуу эмес" class="taste-filter">
+                <span>👌 Ачуу эмес</span>
+            </label>
+
+            <label>
+                <input type="checkbox" value="Эттүү" class="taste-filter">
+                <span>🥩 Эттүү</span>
+            </label>
+
+            <label>
+                <input type="checkbox" value="Даамдуу" class="taste-filter">
+                <span>✨ Даамдуу</span>
+            </label>
+
+        </div>
+
+        <button class="reset-filters" id="resetFilters">
+            <i class="fa-solid fa-rotate-left"></i>
+            Тандоону тазалоо
+        </button>
+
+    </div>
+
+    <!-- FOOD RESULTS -->
+    <div class="food-heading">
+
+        <div>
+            <span class="gold-label">FRESH & DELICIOUS</span>
+            <h2>Сиз үчүн даярдалган</h2>
+        </div>
+
+        <span id="resultCount">0 тамак</span>
+
+    </div>
+
+    <div class="food-grid" id="foodGrid">
+
+        <!-- Тамактар JavaScript аркылуу чыгат -->
+
+    </div>
+
+</section>
+
+<!-- FAVORITES -->
+<section class="favorites-section" id="favorites">
+
+    <div class="section-heading">
+        <span class="gold-label">YOUR FAVORITES</span>
+        <h2>♡ Сүйүктүү тамактарыңыз</h2>
+        <p>Сактап койгон тамактарыңыз ушул жерде болот.</p>
+    </div>
+
+    <div class="food-grid" id="favoritesGrid"></div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+        alt="BILAL restaurant">
+    </div>
+
+    <div class="about-content">
+
+        <span class="gold-label">ABOUT BILAL</span>
+
+        <h2>Даам жана сапат — биздин өзгөчөлүк</h2>
+
+        <p>
+            БИЛАЛ ресторанына кош келиңиз!
+            Биз ар бир конокко сапаттуу тамак,
+            жагымдуу атмосфера жана мыкты тейлөө
+            тартуулоону максат кылабыз.
+        </p>
+
+        <p>
+            Биздин менюдан өзүңүзгө ылайыктуу
+            даамды таап, өзгөчө көз ирмемдерди
+            өткөрүңүз.
+        </p>
+
+        <a href="#menu" class="gold-button">
+            Тамактарды көрүү
+        </a>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <span class="gold-label">BILAL RESTAURANT</span>
+
+    <h2>Даамдуу көз ирмемдер биз менен!</h2>
+
+    <p>Жаңы меню жана атайын сунуштардан кабардар болуңуз.</p>
+
+    <div class="newsletter-form">
+        <input type="email" id="newsletterEmail"
+        placeholder="Email дарегиңиз">
+
+        <button id="newsletterButton">
+            Катталуу
+        </button>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="section-heading">
+        <span class="gold-label">CONTACT US</span>
+        <h2>Биз менен байланышыңыз</h2>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Дарегибиз</h3>
+            <p>Кыргызстан, Каракол шаары</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Телефон</h3>
+            <p>0555 822 428</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-regular fa-clock"></i>
+            <h3>Иштөө убактысы</h3>
+            <p>Күн сайын</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-logo">
+        <h2>BILAL</h2>
+        <span>PREMIUM RESTAURANT</span>
+    </div>
+
+    <p>
+        Өзгөчө даам. Мыкты сапат.
+        Жагымдуу маанай.
+    </p>
+
+    <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+
+    <p class="copyright">
+        © 2026 BILAL RESTAURANT
+    </p>
+
+</footer>
+
+<!-- CART MODAL -->
+<div class="modal" id="cartModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeCart()">×</button>
+
+        <h2>🛒 Сиздин себетиңиз</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            <span>Жалпы сумма:</span>
+            <strong id="cartTotal">0 сом</strong>
+        </div>
+
+        <button class="gold-button checkout-button"
+        onclick="checkout()">
+            Буйрутма берүү
+        </button>
+
+    </div>
+
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeLogin()">×</button>
+
+        <h2>Кош келиңиз!</h2>
+
+        <p>Аккаунтуңузга кириңиз.</p>
+
+        <form id="loginForm">
+
+            <input type="text"
+            id="userName"
+            placeholder="Атыңыз"
+            required>
+
+            <input type="email"
+            id="userEmail"
+            placeholder="Email дарегиңиз"
+            required>
+
+            <input type="password"
+            id="userPassword"
+            placeholder="Сыр сөз"
+            required>
+
+            <button type="submit" class="gold-button">
+                Кирүү / Катталуу
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- NOTIFICATION -->
+<div class="notification" id="notification"></div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
